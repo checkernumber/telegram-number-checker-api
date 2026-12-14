@@ -1,5 +1,5 @@
 # CheckNumber Telegram Number Checker API
-> Official integration context generated from the checked API expansion manifest.
+The CheckNumber Telegram Number Checker API processes uploaded files asynchronously. This guide covers Number Checker, Activity Checker, Profile Checker. Use the tables below to compare upload limits, billing minimums and exported columns.
 
 ## Canonical resources
 - [tg](https://docs.checknumber.ai/telegram-bulk-number-checker)
